@@ -1,0 +1,54 @@
+site_name: Производственная практика ПМ.01 — Разработка модулей программного обеспечения
+
+use_directory_urls: false
+
+theme:
+  name: material
+  language: ru
+  features:
+    - content.code.copy
+    - navigation.top
+    - navigation.tracking
+    - navigation.sections
+    - toc.follow
+
+plugins:
+  - search
+
+nav:
+  - Главная: index.md
+  - Предметные области: subject_areas.md
+  - Архитектура:
+      - Структура решения: architecture/solution.md
+  - API:
+      - Контракт REST API: api/events-api.md
+  - Теория:
+      - 1. Архитектура приложения: theory/01-architecture.md
+      - 2. REST API и CRUD: theory/02-rest-api.md
+      - 3. EF Core и база данных: theory/03-database.md
+      - 4. JWT, роли и доступ: theory/04-auth.md
+      - 5. Паттерны проектирования: theory/05-patterns.md
+      - 6. Кэширование и логирование: theory/06-cache-logging.md
+      - 7. Генерация отчётов: theory/07-reports.md
+  - Практика:
+      - 1. Создание проекта и слоёв: practice/01-project-setup.md
+      - 2. База данных и модели: practice/02-database-models.md
+      - 3. Repository и Service Layer: practice/03-repository-service.md
+      - 4. REST API событий: practice/04-events-api.md
+      - 5. JWT и роли: practice/05-auth-roles.md
+      - 6. Генератор, логи и кэш: practice/06-generator-logs-cache.md
+      - 7. Аналитика и отчёты: practice/07-analytics-reports.md
+      - 8. Визуализация и модификации: practice/08-visualization-modification.md
+
+markdown_extensions:
+  - tables
+  - admonition
+  - attr_list
+  - md_in_html
+  - toc:
+      permalink: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.details
+  - pymdownx.superfences
+
